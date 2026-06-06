@@ -1,0 +1,4 @@
+# Dependências instaladas via %pip dentro do notebook 03.
+# O Databricks Runtime já fornece pyspark; estas são as libs adicionais.
+ruamel.yaml>=0.18
+requests>=2.31

@@ -1,0 +1,20 @@
+# Segredos — NUNCA commitar
+.env
+*.pat
+*.token
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Databricks
+.databricks/
+
+# SO / editores
+.DS_Store
+.vscode/
+.idea/
